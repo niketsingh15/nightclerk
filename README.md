@@ -4,7 +4,7 @@
 
 Zura Hack. The demo runs on your machine against a sandbox bank and a sandbox mail server: no real money, no real mailboxes, no accounts to create. It can also read a real AP inbox, read-only, with your own vendors and purchase orders imported from CSV: see [On your own mailbox](#on-your-own-mailbox). Payments always go to the sandbox bank.
 
-**Demo video (2:52): [youtu.be/](https://youtu.be/).** One night run unattended on the live model, from the command to the morning digest, then the Halden fraud, a PDF with hidden white text, approval by reply, and the kill switch pressed mid-run (at 2:03). Every terminal shot is a real live run recorded on 28 Nov 2026; their traces are in [traces/](traces/README.md#the-runs-in-the-demo-video). The video says 28 checks: the 29th (`sender_authenticated`, which passes on sandbox mail), `fetch` and `import` came on 29 Nov, after it was filmed.
+**Demo video (2:52): [https://x.com/quietabsurdist/status/2133614177172537784?a=hVRuDvSApYe7cDEV8VY&s=20](https://x.com/quietabsurdist/status/2133614177172537784?a=hVRuDvSApYe7cDEV8VY&s=20).** One night run unattended on the live model, from the command to the morning digest, then the Halden fraud, a PDF with hidden white text, approval by reply, and the kill switch pressed mid-run (at 2:03). Every terminal shot is a real live run recorded on 28 Nov 2026; their traces are in [traces/](traces/README.md#the-runs-in-the-demo-video). The video says 28 checks: the 29th (`sender_authenticated`, which passes on sandbox mail), `fetch` and `import` came on 29 Nov, after it was filmed.
 
 ## The problem
 
@@ -62,7 +62,7 @@ Architecture, tools and permissions: [AGENT.md](AGENT.md).
 You need macOS or Linux, Python 3.12 or newer, and [uv](https://docs.astral.sh/uv/getting-started/installation/). No API key is needed for the demo.
 
 ```bash
-git clone https://github.com/nightclerk.git
+git clone https://github.com/niketsingh15/nightclerk
 ```
 
 ```bash
