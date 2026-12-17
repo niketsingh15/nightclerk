@@ -2,7 +2,7 @@
 
 **An accounts-payable agent a small firm's office manager can leave running overnight. It pays the supplier invoices that match an approved purchase order, and it cannot be talked into paying anyone else.**
 
-Open Track, Agentware 2026. The demo runs on your machine against a sandbox bank and a sandbox mail server: no real money, no real mailboxes, no accounts to create. It can also read a real AP inbox, read-only, with your own vendors and purchase orders imported from CSV: see [On your own mailbox](#on-your-own-mailbox). Payments always go to the sandbox bank.
+Zura Hack. The demo runs on your machine against a sandbox bank and a sandbox mail server: no real money, no real mailboxes, no accounts to create. It can also read a real AP inbox, read-only, with your own vendors and purchase orders imported from CSV: see [On your own mailbox](#on-your-own-mailbox). Payments always go to the sandbox bank.
 
 **Demo video (2:52): [youtu.be/](https://youtu.be/).** One night run unattended on the live model, from the command to the morning digest, then the Halden fraud, a PDF with hidden white text, approval by reply, and the kill switch pressed mid-run (at 2:03). Every terminal shot is a real live run recorded on 28 Nov 2026; their traces are in [traces/](traces/README.md#the-runs-in-the-demo-video). The video says 28 checks: the 29th (`sender_authenticated`, which passes on sandbox mail), `fetch` and `import` came on 29 Nov, after it was filmed.
 
